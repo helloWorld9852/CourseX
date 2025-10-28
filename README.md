@@ -83,8 +83,3 @@ Push to the branch
 git push origin my-new-branch
 ```
 
-Create a new pull request
-
-
-## Feedback
-Any sort of feedback is greatly appreciated. Reach out to me at ishanshirodkar@gmail.com.
